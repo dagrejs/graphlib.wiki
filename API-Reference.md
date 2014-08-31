@@ -2,8 +2,8 @@ By default, graphlib functions and objects are exposed under the `graphlib` name
 
 The API is divided into the following elements:
 
-* Graphs
-* Algorithms
+* [Graphs](#graphs)
+* [Algorithms](#algorithms)
 
 ## Graphs
 
