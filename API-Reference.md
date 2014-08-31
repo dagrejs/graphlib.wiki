@@ -104,5 +104,22 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 <a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
 
-<a name="alg-dijkstra" href="#alg-dijkstra">#</a> alg.**dijkstra**(*graph*, *source*, *weightFn*, *edgeFn*)
+<a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
 
+<a name="alg-find-cycles" href="#alg-find-cycles">#</a> alg.**findCycles**(*graph*)
+
+<a name="alg-floyd-warshall" href="#alg-floyd-warshall">#</a> alg.**floydWarshall**(*graph*, *weightFn*, *edgeFn*)
+
+<a name="alg-greedy-fas" href="#alg-greedy-fas">#</a> alg.**greedyFAS**(*graph*, *weightFn*)
+
+<a name="alg-is-acyclic" href="#alg-is-acyclic">#</a> alg.**isAcyclic**(*graph*)
+
+<a name="alg-postorder" href="#alg-postorder">#</a> alg.**postorder**(*graph*, *vs*, *fn*, *successorsFn*)
+
+<a name="alg-preorder" href="#alg-preorder">#</a> alg.**preorder**(*graph*, *vs*, *fn*, *successorsFn*)
+
+<a name="alg-prim" href="#alg-prim">#</a> alg.**prim**(*graph*, *weightFn*)
+
+<a name="alg-tarjan" href="#alg-tarjan">#</a> alg.**tarjan**(*graph*)
+
+<a name="alg-topsort" href="#alg-topsort">#</a> alg.**topsort**(*graph*)
