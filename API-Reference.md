@@ -84,4 +84,16 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 ### Compound Graph API
 
+#### Graph Functions
+
+<a name="getNestingTree" href="#getNestingTree">#</a> graph.**getNestingTree**()
+
+#### Node Functions
+
+<a name="getParent" href="#getParent">#</a> graph.**getParent**(*v*)
+
+<a name="getChildren" href="#getChildren">#</a> graph.**getChildren**(*v*)
+
+<a name="setParent" href="#setParent">#</a> graph.**setParent**(*v*, *parent*)
+
 ## Algorithms
