@@ -32,7 +32,8 @@ g.setEdge("a", "b");
 // created with an undefined label.
 g.setEdge("c", "d", { k: 456 });
 
-// Prints `[ { v: 'a', w: 'b' }, { v: 'c', w: 'd', label: { k: 456 } } ]`.
+// Prints `[ { v: 'a', w: 'b' },
+//           { v: 'c', w: 'd', label: { k: 456 } } ]`.
 console.log(g.edges());
 
 // Which edges leave node "a"? This prints `[ { v: 'a', w: 'b' } ]`
