@@ -18,6 +18,70 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 ### Common Graph API
 
+#### Graph Functions
+
+<a name="getGraph" href="#getGraph">#</a> graph.**getGraph**()
+
+<a name="setGraph" href="#setGraph">#</a> graph.**setGraph**(*label*)
+
+<a name="updateGraph" href="#updateGraph">#</a> graph.**updateGraph**(*fn*)
+
+<a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
+
+<a name="nodeCount" href="#nodeCount">#</a> graph.**nodeCount**()
+
+<a name="nodeIds" href="#nodeIds">#</a> graph.**nodeIds**()
+
+<a name="nodes" href="#nodes">#</a> graph.**nodes**()
+
+<a name="sources" href="#sources">#</a> graph.**sources**()
+
+<a name="sinks" href="#sinks">#</a> graph.**sinks**()
+
+<a name="edgeCount" href="#edgeCount">#</a> graph.**edgeCount**()
+
+<a name="edges" href="#edges">#</a> graph.**edges**()
+
+<a name="copy" href="#copy">#</a> graph.**copy**()
+
+<a name="filterNodes" href="#filterNodes">#</a> graph.**filterNodes**(*predicate*)
+
+#### Node Functions
+
+<a name="hasNode" href="#hasNode">#</a> graph.**hasNode**(*v*)
+
+<a name="getNode" href="#getNode">#</a> graph.**getNode**(*v*)
+
+<a name="setNode" href="#setNode">#</a> graph.**setNode**(*v*, *[label]*)
+
+<a name="updateNode" href="#updateNode">#</a> graph.**updateNode**(*v*, *fn*)
+
+<a name="removeNode" href="#removeNode">#</a> graph.**removeNode**(*v*)
+
+<a name="predecessors" href="#predecessors">#</a> graph.**predecessors**(*v*)
+
+<a name="successors" href="#successors">#</a> graph.**successors**(*v*)
+
+<a name="neighbors" href="#neighbors">#</a> graph.**neighbors**(*v*)
+
+<a name="inEdges" href="#inEdges">#</a> graph.**inEdges**(*v*)
+
+<a name="outEdges" href="#outEdges">#</a> graph.**outEdges**(*v*)
+
+<a name="nodeEdges" href="#nodeEdges">#</a> graph.**nodeEdges**(*v*)
+
+#### Edge Functions
+
+<a name="hasEdge" href="#hasEdge">#</a> graph.**hasEdge**(*v*, *w*)
+
+<a name="getEdge" href="#getEdge">#</a> graph.**getEdge**(*v*, *w*)
+
+<a name="setEdge" href="#setEdge">#</a> graph.**setEdge**(*v*, *w*, *[label]*)
+
+<a name="updateEdge" href="#updateEdge">#</a> graph.**updateEdge**(*v*, *w*, *fn*)
+
+<a name="removeEdge" href="#removeEdge">#</a> graph.**removeEdge**(*v*, *w*)
+
 ### Compound Graph API
 
 ## Algorithms
