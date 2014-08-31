@@ -97,3 +97,12 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 <a name="setParent" href="#setParent">#</a> graph.**setParent**(*v*, *parent*)
 
 ## Algorithms
+
+<a name="alg-components" href="#alg-components">#</a> alg.**components**(*graph*)
+
+<a name="alg-dfs" href="#alg-dfs">#</a> alg.**dfs**(*graph*, *vs*, *order*, *fn*, *successors*)
+
+<a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
+
+<a name="alg-dijkstra" href="#alg-dijkstra">#</a> alg.**dijkstra**(*graph*, *source*, *weightFn*, *edgeFn*)
+
