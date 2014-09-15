@@ -20,31 +20,27 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 #### Graph Functions
 
+<a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
+
+<a name="isMultigraph" href="#isMultigraph">#</a> graph.**isMultigraph**()
+
+<a name="isCompound" href="#isCompound">#</a> graph.**isCompound**()
+
 <a name="getGraph" href="#getGraph">#</a> graph.**getGraph**()
 
 <a name="setGraph" href="#setGraph">#</a> graph.**setGraph**(*label*)
 
-<a name="updateGraph" href="#updateGraph">#</a> graph.**updateGraph**(*fn*)
-
-<a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
-
 <a name="nodeCount" href="#nodeCount">#</a> graph.**nodeCount**()
 
-<a name="nodeIds" href="#nodeIds">#</a> graph.**nodeIds**()
+<a name="edgeCount" href="#edgeCount">#</a> graph.**edgeCount**()
 
 <a name="nodes" href="#nodes">#</a> graph.**nodes**()
+
+<a name="edges" href="#edges">#</a> graph.**edges**()
 
 <a name="sources" href="#sources">#</a> graph.**sources**()
 
 <a name="sinks" href="#sinks">#</a> graph.**sinks**()
-
-<a name="edgeCount" href="#edgeCount">#</a> graph.**edgeCount**()
-
-<a name="edges" href="#edges">#</a> graph.**edges**()
-
-<a name="copy" href="#copy">#</a> graph.**copy**()
-
-<a name="filterNodes" href="#filterNodes">#</a> graph.**filterNodes**(*predicate*)
 
 #### Node Functions
 
@@ -53,8 +49,6 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 <a name="getNode" href="#getNode">#</a> graph.**getNode**(*v*)
 
 <a name="setNode" href="#setNode">#</a> graph.**setNode**(*v*, *[label]*)
-
-<a name="updateNode" href="#updateNode">#</a> graph.**updateNode**(*v*, *fn*)
 
 <a name="removeNode" href="#removeNode">#</a> graph.**removeNode**(*v*)
 
@@ -70,6 +64,12 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 <a name="nodeEdges" href="#nodeEdges">#</a> graph.**nodeEdges**(*v*)
 
+<a name="getParent" href="#getParent">#</a> graph.**getParent**(*v*)
+
+<a name="getChildren" href="#getChildren">#</a> graph.**getChildren**(*v*)
+
+<a name="setParent" href="#setParent">#</a> graph.**setParent**(*v*, *parent*)
+
 #### Edge Functions
 
 <a name="hasEdge" href="#hasEdge">#</a> graph.**hasEdge**(*v*, *w*)
@@ -78,23 +78,7 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 <a name="setEdge" href="#setEdge">#</a> graph.**setEdge**(*v*, *w*, *[label]*)
 
-<a name="updateEdge" href="#updateEdge">#</a> graph.**updateEdge**(*v*, *w*, *fn*)
-
 <a name="removeEdge" href="#removeEdge">#</a> graph.**removeEdge**(*v*, *w*)
-
-### Compound Graph API
-
-#### Graph Functions
-
-<a name="getNestingTree" href="#getNestingTree">#</a> graph.**getNestingTree**()
-
-#### Node Functions
-
-<a name="getParent" href="#getParent">#</a> graph.**getParent**(*v*)
-
-<a name="getChildren" href="#getChildren">#</a> graph.**getChildren**(*v*)
-
-<a name="setParent" href="#setParent">#</a> graph.**setParent**(*v*, *parent*)
 
 ## Algorithms
 
