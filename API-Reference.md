@@ -100,8 +100,6 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 <a name="alg-components" href="#alg-components">#</a> alg.**components**(*graph*)
 
-<a name="alg-dfs" href="#alg-dfs">#</a> alg.**dfs**(*graph*, *vs*, *order*, *fn*, *successors*)
-
 <a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
 
 <a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
@@ -110,13 +108,11 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 <a name="alg-floyd-warshall" href="#alg-floyd-warshall">#</a> alg.**floydWarshall**(*graph*, *weightFn*, *edgeFn*)
 
-<a name="alg-greedy-fas" href="#alg-greedy-fas">#</a> alg.**greedyFAS**(*graph*, *weightFn*)
-
 <a name="alg-is-acyclic" href="#alg-is-acyclic">#</a> alg.**isAcyclic**(*graph*)
 
-<a name="alg-postorder" href="#alg-postorder">#</a> alg.**postorder**(*graph*, *vs*, *fn*, *successorsFn*)
+<a name="alg-postorder" href="#alg-postorder">#</a> alg.**postorder**(*graph*, *vs*)
 
-<a name="alg-preorder" href="#alg-preorder">#</a> alg.**preorder**(*graph*, *vs*, *fn*, *successorsFn*)
+<a name="alg-preorder" href="#alg-preorder">#</a> alg.**preorder**(*graph*, *vs*)
 
 <a name="alg-prim" href="#alg-prim">#</a> alg.**prim**(*graph*, *weightFn*)
 
