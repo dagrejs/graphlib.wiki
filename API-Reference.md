@@ -195,17 +195,29 @@ Return all nodes that are successors of the specified node or `undefined` if nod
 
 Return all nodes that are predecessors or successors of the specified node or `undefined` if node `v` is not in the graph. Takes `O(|V|)` time.
 
-<a name="inEdges" href="#inEdges">#</a> graph.**inEdges**(*v*)
+<a name="inEdges" href="#inEdges">#</a> graph.**inEdges**(*v*, *[u]*)
 
-<a name="outEdges" href="#outEdges">#</a> graph.**outEdges**(*v*)
+Return all edges that point to the node `v`. Optionally filters those edges down to just those coming from node `u`. Behavior is undefined for undirected graphs - use [nodeEdges](#nodeEdges) instead. Returns `undefined` if node `v` is not in the graph. Takes `O(|E|)` time.
 
-<a name="nodeEdges" href="#nodeEdges">#</a> graph.**nodeEdges**(*v*)
+<a name="outEdges" href="#outEdges">#</a> graph.**outEdges**(*v*, *[w]*)
 
-<a name="getParent" href="#getParent">#</a> graph.**getParent**(*v*)
+Return all edges that are pointed at by node `v`. Optionally filters those edges down to just those point to `w`. Behavior is undefined for undirected graphs - use [nodeEdges](#nodeEdges) instead. Returns `undefined` if node `v` is not in the graph. Takes `O(|E|)` time.
 
-<a name="getChildren" href="#getChildren">#</a> graph.**getChildren**(*v*)
+<a name="nodeEdges" href="#nodeEdges">#</a> graph.**nodeEdges**(*v*, *[w]*)
+
+Returns all edges to or from node `v` regardless of direction. Optionally filters those edges down to just those between nodes `v` and `w` regardless of direction. Returns `undefined` if node `v` is not in the graph. Takes `O(|E|)` time.
+
+<a name="parent" href="#parent">#</a> graph.**parent**(*v*)
+
+Returns the node that is a parent of node `v` or `undefined` if node `v` does not have a parent or is not a member of the graph. Always returns `undefined` for graphs that are not compound. Takes `O(1)` time.
+
+<a name="children" href="#children">#</a> graph.**children**(*v*)
+
+Returns all nodes that are children of node `v` or `undefined` if node `v` is not in the graph. Always returns `[]` for graphs that are not compound. Takes `O(|V|)` time.
 
 <a name="setParent" href="#setParent">#</a> graph.**setParent**(*v*, *parent*)
+
+Sets the parent for `v` to `parent` if it is defined or removes the parent for `v` if `parent` is undefined. Throws an error if the graph is not compound. Returns the graph, allowing this to be chained with other functions. Takes `O(1)` time.
 
 <a name="hasEdge" href="#hasEdge">#</a> graph.**hasEdge**(*v*, *w*)
 
