@@ -102,6 +102,10 @@ g.parent("b");      // returns "parent"
 g.parent("parent"); // returns undefined
 ```
 
+### Default Labels
+
+When a node or edge is created without a label, a default label can be assigned. See [setDefaultNodeLabel](#setDefaultNodeLabel) and [setDefaultEdgeLabel](#setDefaultEdgeLabel).
+
 ### Graph API
 
 <a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
@@ -150,6 +154,14 @@ Returns the number of nodes in the graph.
 <a name="edgeCount" href="#edgeCount">#</a> graph.**edgeCount**()
 
 Returns the number of edges in the graph.
+
+<a name="setDefaultNodeLabel" href="#setDefaultNodeLabel">#</a> graph.**setDefaultNodeLabel**(val)
+
+Sets a new default value that is assigned to nodes that are created without a label. If `val` is not a function it is assigned as the label directly. If `val` is a function, it is called with the id of the node being created.
+
+<a name="setDefaultEdgeLabel" href="setDefaultEdgeLabel">#</a> graph.**setDefaultEdgeLabel**(val)
+
+Sets a new default value that is assigned to edges that are created without a label. If `val` is not a function it is assigned as the label directly. If `val` is a function, it is called with the parameters `(v, w, name)`.
 
 <a name="nodes" href="#nodes">#</a> graph.**nodes**()
 
