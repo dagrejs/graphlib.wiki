@@ -254,9 +254,9 @@ Removes the edge (`v`, `w`) if the graph has an edge between `v` and `w` with th
 
 ## Serialization
 
-<a name="json-write" href="#json-write">#</a> json.write(*g*)
+<a name="json-write" href="#json-write">#</a> json.**write**(*g*)
 
-<a name="json-read" href="#json-read">#</a> json.read(*json*)
+<a name="json-read" href="#json-read">#</a> json.**read**(*json*)
 
 ## Algorithms
 
