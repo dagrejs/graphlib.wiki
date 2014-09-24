@@ -8,6 +8,7 @@ This page describes the concepts in graphlib and provides a reference for the AP
     * [Compound Graphs](#compound-graphs)
     * [Default Labels](#default-labels)
 * [Graph API](#graph-api)
+* [Serialization](#serialization)
 * [Algorithms](#algorithms)
 
 ## Graph Concepts
@@ -250,6 +251,12 @@ Creates or updates the label for the edge (`v`, `w`) with the optionally supplie
 <a name="removeEdge" href="#removeEdge">#</a> graph.**removeEdge**(*v*, *w*)
 
 Removes the edge (`v`, `w`) if the graph has an edge between `v` and `w` with the optional `name`. If not this function does nothing. The `name` parameter is only useful with [multigraphs](#multigraphs). `v` and `w` can be interchanged for undirected graphs. Takes `O(1)` time.
+
+## Serialization
+
+<a name="json-write" href="#json-write">#</a> json.write(*g*)
+
+<a name="json-read" href="#json-read">#</a> json.read(*json*)
 
 ## Algorithms
 
