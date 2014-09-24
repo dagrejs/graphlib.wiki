@@ -4,6 +4,7 @@ Graphlib is a JavaScript library for creating and modifying directed and undirec
 
 * [Installing](#installing)
     * [NPM Install](#npm-install)
+    * [Bower Install](#bower-install)
     * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
 * [[Example]]
@@ -22,12 +23,11 @@ To get graphlib from npm, use:
 
     $ npm install graphlib
 
-### Browser Scripts
+### Bower Install
 
-You can get the latest browser-ready scripts:
+You can install graphlib with bower using the following command:
 
-* [graphlib.js](http://cpettitt.github.io/project/graphlib/latest/graphlib.js)
-* [graphlib.min.js](http://cpettitt.github.io/project/graphlib/latest/graphlib.min.js)
+    $ bower install graphlib
 
 ### Source Build
 
