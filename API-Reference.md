@@ -3,6 +3,10 @@ By default, graphlib functions and objects are exposed under the `graphlib` name
 The API is divided into the following elements:
 
 * [Graphs](#graphs)
+    * [Node and Edge Representation](#node-and-edge-representation)
+    * [Multi-graphs](#multi-graphs)
+    * [Compound Graphs](#compound-graphs)
+    * [Graph API](#graph-api)
 * [Algorithms](#algorithms)
 
 ## Graphs
@@ -56,6 +60,12 @@ var g = new Graph();
 g.setEdge("source", "target", "my-label");
 g.edge({ v: "source", w: "target" }); // returns "my-label"
 ```
+
+### Multi-graphs
+
+### Compound Graphs
+
+### Graph API
 
 <a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
 
