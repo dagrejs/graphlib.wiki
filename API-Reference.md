@@ -2,15 +2,15 @@ This page describes the concepts in graphlib and provides a reference for the AP
 
 **Table of Contents**
 
-* [Graphs](#graphs)
+* [Graph Concepts](#graph-concepts)
     * [Node and Edge Representation](#node-and-edge-representation)
     * [Multigraphs](#multigraphs)
     * [Compound Graphs](#compound-graphs)
     * [Default Labels](#default-labels)
-    * [Graph API](#graph-api)
+* [Graph API](#graph-api)
 * [Algorithms](#algorithms)
 
-## Graphs
+## Graph Concepts
 
 Graphlib has a single graph type: `Graph`. To create a new instance:
 
@@ -107,7 +107,7 @@ g.parent("parent"); // returns undefined
 
 When a node or edge is created without a label, a default label can be assigned. See [setDefaultNodeLabel](#setDefaultNodeLabel) and [setDefaultEdgeLabel](#setDefaultEdgeLabel).
 
-### Graph API
+## Graph API
 
 <a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
 
@@ -232,13 +232,24 @@ Returns all nodes that are children of node `v` or `undefined` if node `v` is no
 
 Sets the parent for `v` to `parent` if it is defined or removes the parent for `v` if `parent` is undefined. Throws an error if the graph is not compound. Returns the graph, allowing this to be chained with other functions. Takes `O(1)` time.
 
-<a name="hasEdge" href="#hasEdge">#</a> graph.**hasEdge**(*v*, *w*)
+<a name="hasEdge" href="#hasEdge">#</a> graph.**hasEdge**(*v*, *w*, *[name]*)
+<a name="hasEdge2" href="#hasEdge2">#</a> graph.**hasEdge**(*edgeObj*)
 
-<a name="getEdge" href="#getEdge">#</a> graph.**getEdge**(*v*, *w*)
+Returns true if the graph has an edge between `v` and `w` with the optional `name`. The `name` parameter is only useful with [multigraphs](#multigraphs). `v` and `w` can be interchanged for undirected graphs. Takes `O(1)` time.
 
-<a name="setEdge" href="#setEdge">#</a> graph.**setEdge**(*v*, *w*, *[label]*)
+<a name="edge" href="#edge">#</a> graph.**edge**(*v*, *w*, *[name]*)
+<a name="edge2" href="#edge2">#</a> graph.**edge**(*edgeObj*)
+
+Returns the label for the edge (`v`, `w`) if the graph has an edge between `v` and `w` with the optional `name`. Returned `undefined` if there is no such edge in the graph. The `name` parameter is only useful with [multigraphs](#multigraphs). `v` and `w` can be interchanged for undirected graphs. Takes `O(1)` time.
+
+<a name="setEdge" href="#setEdge">#</a> graph.**setEdge**(*v*, *w*, *[label]*, *[name]*)
+<a name="setEdge2" href="#setEdge2">#</a> graph.**setEdge**(*edgeObj*, *[label]*)
+
+Creates or updates the label for the edge (`v`, `w`) with the optionally supplied `name`. If `label` is supplied it is set as the value for the edge. If `label` is not supplied and the edge was created by this call then the [default edge label](#default-labels) will be assigned. The `name` parameter is only useful with [multigraphs](#multigraphs). Returns the graph, allowing this to be chained with other functions. Takes `O(1)` time.
 
 <a name="removeEdge" href="#removeEdge">#</a> graph.**removeEdge**(*v*, *w*)
+
+Removes the edge (`v`, `w`) if the graph has an edge between `v` and `w` with the optional `name`. If not this function does nothing. The `name` parameter is only useful with [multigraphs](#multigraphs). `v` and `w` can be interchanged for undirected graphs. Takes `O(1)` time.
 
 ## Algorithms
 
