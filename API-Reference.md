@@ -4,7 +4,7 @@ The API is divided into the following elements:
 
 * [Graphs](#graphs)
     * [Node and Edge Representation](#node-and-edge-representation)
-    * [Multi-graphs](#multi-graphs)
+    * [Multigraphs](#multigraphs)
     * [Compound Graphs](#compound-graphs)
     * [Graph API](#graph-api)
 * [Algorithms](#algorithms)
@@ -51,7 +51,7 @@ However, we need a way to uniquely identify an edge in a single object for vario
 
 * **v**: the id of the source or tail node of an edge
 * **w**: the id of the target or head node of an edge
-* **name** (optional): the name that uniquely identifies a multi-edge.
+* **name** (optional): the name that uniquely identifies a [multi-edge](#multigraphs).
 
 Any edge function that takes an edge id will also work with an `edgeObj`. For example:
 
@@ -61,7 +61,33 @@ g.setEdge("source", "target", "my-label");
 g.edge({ v: "source", w: "target" }); // returns "my-label"
 ```
 
-### Multi-graphs
+### Multigraphs
+
+A [multigraph](https://en.wikipedia.org/wiki/Multigraph) is a graph that can have more than one edge between the same pair of nodes. By default graphlib graphs are not multigraphs, but a multigraph can be constructed by setting the `multigraph` property to true:
+
+```js
+var g = new Graph({ multigraph: true });
+```
+
+With multiple edges between two nodes we need some way to uniquely identify each edge. We call this the `name` property. Here's an example of creating a couple of edges between the same nodes:
+
+```js
+var g = new Graph({ multigraph: true });
+g.setEdge("a", "b", "edge1-label", "edge1");
+g.setEdge("a", "b", "edge2-label", "edge2");
+g.getEdge("a", "b", "edge1"); // returns "edge1-label"
+g.getEdge("a", "b", "edge2"); // returns "edge2-label"
+g.edges(); // returns [{ v: "a", w: "b", name: "edge1" },
+           //          { v: "a", w: "b", name: "edge2" }]
+```
+
+A multigraph still allows an edge with no name to be created:
+
+```js
+var g = new Graph({ multigraph: true });
+g.setEdge("a", "b", "my-label");
+g.edge({ v: "a", w: "b" }); // returns "my-label"
+```
 
 ### Compound Graphs
 
