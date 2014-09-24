@@ -169,17 +169,31 @@ Returns those nodes in the graph that have no out-edges. Takes `O(|V|)` time.
 
 <a name="hasNode" href="#hasNode">#</a> graph.**hasNode**(*v*)
 
-<a name="getNode" href="#getNode">#</a> graph.**getNode**(*v*)
+Returns `true` if the graph has a node with the id `v`. Takes `O(1)` time.
+
+<a name="node" href="#node">#</a> graph.**node**(*v*)
+
+Returns the label assigned to the node with the id `v` if it is in the graph. Otherwise returns `false`. Takes `O(1)` time.
 
 <a name="setNode" href="#setNode">#</a> graph.**setNode**(*v*, *[label]*)
 
+Creates or updates the value for the node `v` in the graph. If `label` is supplied it is set as the value for the node. If `label` is not supplied and the node was created by this call then the [default node label](#default-labels) will be assigned. Returns the graph, allowing this to be chained with other functions. Takes `O(1)` time.
+
 <a name="removeNode" href="#removeNode">#</a> graph.**removeNode**(*v*)
+
+Remove the node with the id `v` in the graph or do nothing if the node is not in the graph. If the node was removed this function also removes any incident edges. Returns the graph, allowing this to be chained with other functions. Takes `O(|E|)` time.
 
 <a name="predecessors" href="#predecessors">#</a> graph.**predecessors**(*v*)
 
+Return all nodes that are predecessors of the specified node or `undefined` if node `v` is not in the graph. Behavior is undefined for undirected graphs - use [neighbors](#neighbors) instead. Takes `O(|V|)` time.
+
 <a name="successors" href="#successors">#</a> graph.**successors**(*v*)
 
+Return all nodes that are successors of the specified node or `undefined` if node `v` is not in the graph. Behavior is undefined for undirected graphs - use [neighbors](#neighbors) instead. Takes `O(|V|)` time.
+
 <a name="neighbors" href="#neighbors">#</a> graph.**neighbors**(*v*)
+
+Return all nodes that are predecessors or successors of the specified node or `undefined` if node `v` is not in the graph. Takes `O(|V|)` time.
 
 <a name="inEdges" href="#inEdges">#</a> graph.**inEdges**(*v*)
 
