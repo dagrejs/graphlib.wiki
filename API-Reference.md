@@ -128,21 +128,44 @@ Returns `true` if the graph is a [multigraph](#multigraphs).
 
 Returns `true` if the graph is [compound](#compound-graphs).
 
-<a name="getGraph" href="#getGraph">#</a> graph.**getGraph**()
+<a name="graph" href="#graph">#</a> graph.**graph**()
+
+Returns the currently assigned label for the graph. If no label has been assigned, returns `undefined`. Example:
+
+```js
+var g = new Graph();
+g.graph(); // returns undefined
+g.setGraph("graph-label");
+g.graph(); // returns "graph-label"
+```
 
 <a name="setGraph" href="#setGraph">#</a> graph.**setGraph**(*label*)
 
+Sets the label for the graph to `label`.
+
 <a name="nodeCount" href="#nodeCount">#</a> graph.**nodeCount**()
+
+Returns the number of nodes in the graph.
 
 <a name="edgeCount" href="#edgeCount">#</a> graph.**edgeCount**()
 
+Returns the number of edges in the graph.
+
 <a name="nodes" href="#nodes">#</a> graph.**nodes**()
+
+Returns the ids of the nodes in the graph. Use [node(v)](#node) to get the label for each node. Takes `O(|V|)` time.
 
 <a name="edges" href="#edges">#</a> graph.**edges**()
 
+Returns the `[edgeObj](#node-and-edge-representation)` for each edge in the graph. Use [edge(edgeObj)](#edge) to get the label for each edge. Takes `O(|E|)` time.
+
 <a name="sources" href="#sources">#</a> graph.**sources**()
 
+Returns those nodes in the graph that have no in-edges. Takes `O(|V|)` time.
+
 <a name="sinks" href="#sinks">#</a> graph.**sinks**()
+
+Returns those nodes in the graph that have no out-edges. Takes `O(|V|)` time.
 
 <a name="hasNode" href="#hasNode">#</a> graph.**hasNode**(*v*)
 
