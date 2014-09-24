@@ -1,6 +1,6 @@
-By default, graphlib functions and objects are exposed under the `graphlib` namespace.
+This page describes the concepts in graphlib and provides a reference for the API. By default, graphlib functions and objects are exposed under the `graphlib` namespace.
 
-The API is divided into the following elements:
+**Table of Contents**
 
 * [Graphs](#graphs)
     * [Node and Edge Representation](#node-and-edge-representation)
@@ -91,13 +91,42 @@ g.edge({ v: "a", w: "b" }); // returns "my-label"
 
 ### Compound Graphs
 
+A compound graph is one where a node can be the parent of other nodes. The child nodes form a "subgraph". Here's an example of constructing and interacting with a compound graph:
+
+```js
+var g = new Graph({ compound: true });
+g.setParent("a", "parent");
+g.setParent("b", "parent");
+g.parent("a");      // returns "parent"
+g.parent("b");      // returns "parent"
+g.parent("parent"); // returns undefined
+```
+
 ### Graph API
 
 <a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
 
+Returns `true` if the graph is [directed](https://en.wikipedia.org/wiki/Directed_graph). A directed graph treats the order of nodes in an edge as significant whereas an [undirected](https://en.wikipedia.org/wiki/Graph_(mathematics)#Undirected_graph) graph does not. This example demonstrates the difference:
+
+```js
+var directed = new Graph({ directed: true });
+directed.setEdge("a", "b", "my-label");
+directed.edge("a", "b"); // returns "my-label"
+directed.edge("b", "a"); // returns undefined
+
+var undirected = new Graph({ directed: false });
+undirected.setEdge("a", "b", "my-label");
+undirected.edge("a", "b"); // returns "my-label"
+undirected.edge("b", "a"); // returns undefined
+```
+
 <a name="isMultigraph" href="#isMultigraph">#</a> graph.**isMultigraph**()
 
+Returns `true` if the graph is a [multigraph](#multigraphs).
+
 <a name="isCompound" href="#isCompound">#</a> graph.**isCompound**()
+
+Returns `true` if the graph is [compound](#compound-graphs).
 
 <a name="getGraph" href="#getGraph">#</a> graph.**getGraph**()
 
