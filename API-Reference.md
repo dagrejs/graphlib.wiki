@@ -25,7 +25,37 @@ To set the options, pass in an options array to the `Graph` constructor. For exa
 var g = new Graph({ directed: true, compound: true, multigraph: true });
 ```
 
-### Graph Functions
+### Node and Edge Representation
+
+In graphlib, a node is represented by a user-supplied String id. All node related functions use this String id as a way to uniquely identify the node. Here is an example of interacting with nodes:
+
+```js
+var g = new Graph();
+g.setNode("my-id", "my-label");
+g.node("my-id"); // returns "my-label"
+```
+
+Edges in graphlib are identified by the nodes they connect. For example:
+
+```js
+var g = new Graph();
+g.setEdge("source", "target", "my-label");
+g.edge("source", "target"); // returns "my-label"
+```
+
+However, we need a way to uniquely identify an edge in a single object for various edge queries (e.g. [outEdges](#outEdges)). We use `edgeObj`s for this purpose. They consist of the following properties:
+
+* **v**: the id of the source or tail node of an edge
+* **w**: the id of the target or head node of an edge
+* **name** (optional): the name that uniquely identifies a multi-edge.
+
+Any edge function that takes an edge id will also work with an `edgeObj`. For example:
+
+```js
+var g = new Graph();
+g.setEdge("source", "target", "my-label");
+g.edge({ v: "source", w: "target" }); // returns "my-label"
+```
 
 <a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
 
@@ -48,8 +78,6 @@ var g = new Graph({ directed: true, compound: true, multigraph: true });
 <a name="sources" href="#sources">#</a> graph.**sources**()
 
 <a name="sinks" href="#sinks">#</a> graph.**sinks**()
-
-### Node Functions
 
 <a name="hasNode" href="#hasNode">#</a> graph.**hasNode**(*v*)
 
@@ -76,8 +104,6 @@ var g = new Graph({ directed: true, compound: true, multigraph: true });
 <a name="getChildren" href="#getChildren">#</a> graph.**getChildren**(*v*)
 
 <a name="setParent" href="#setParent">#</a> graph.**setParent**(*v*, *parent*)
-
-### Edge Functions
 
 <a name="hasEdge" href="#hasEdge">#</a> graph.**hasEdge**(*v*, *w*)
 
