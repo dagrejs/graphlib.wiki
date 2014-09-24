@@ -7,18 +7,25 @@ The API is divided into the following elements:
 
 ## Graphs
 
-Graphlib comes packaged with four graph types:
+Graphlib has a single graph type: `Graph`. To create a new instance:
 
-* `graphlib.Digraph` - a [simple](https://en.wikipedia.org/wiki/Graph_(mathematics)#Simple_graph) [directed graph](https://en.wikipedia.org/wiki/Directed_graph) that allows for self-loops.
-* `graphlib.Graph` - a [simple](https://en.wikipedia.org/wiki/Graph_(mathematics)#Simple_graph) [undirected graph](https://en.wikipedia.org/wiki/Graph_(mathematics)#Undirected_graph) that allows for self-loops.
-* `graphlib.CDigraph` - a [simple](https://en.wikipedia.org/wiki/Graph_(mathematics)#Simple_graph) [directed graph](https://en.wikipedia.org/wiki/Directed_graph) that can contain subgraphs.
-* `graphlib.CGraph` - a [simple](https://en.wikipedia.org/wiki/Graph_(mathematics)#Simple_graph) [undirected graph](https://en.wikipedia.org/wiki/Graph_(mathematics)#Undirected_graph) that can contain subgraphs.
+```js
+var g = new Graph();
+```
 
-Much of the graphlib API is the same for all of these graphs. This portion of the API is described in [Common Graph API](#common-graph-api). Functions specific to compound graphs can be found in [Compound Graph API](#compound-graph-api). The API for a specific graph type can be found by following the links in the list above.
+By default this will create a directed graph that does not allow multi-edges or compound nodes. The following options can be used when constructing a new graph:
 
-### Common Graph API
+* **directed**: set to `true` to get a directed graph and `false` to get an undirected graph. An undirected graph does not treat the order of nodes in an edge as significant. In other words, `g.edge("a", "b") === g.edge("b", "a")` for an undirected graph. Default: `true`.
+* **multigraph**: set to `true` to allow a graph to have multiple edges between the same pair of nodes. Default: `false`.
+* **compound**: set to `true` to allow a graph to have compound nodes - nodes which can be the parent of other nodes. Default: `false`.
 
-#### Graph Functions
+To set the options, pass in an options array to the `Graph` constructor. For example, to create a directed compound multigraph:
+
+```js
+var g = new Graph({ directed: true, compound: true, multigraph: true });
+```
+
+### Graph Functions
 
 <a name="isDirected" href="#isDirected">#</a> graph.**isDirected**()
 
@@ -42,7 +49,7 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 <a name="sinks" href="#sinks">#</a> graph.**sinks**()
 
-#### Node Functions
+### Node Functions
 
 <a name="hasNode" href="#hasNode">#</a> graph.**hasNode**(*v*)
 
@@ -70,7 +77,7 @@ Much of the graphlib API is the same for all of these graphs. This portion of th
 
 <a name="setParent" href="#setParent">#</a> graph.**setParent**(*v*, *parent*)
 
-#### Edge Functions
+### Edge Functions
 
 <a name="hasEdge" href="#hasEdge">#</a> graph.**hasEdge**(*v*, *w*)
 
