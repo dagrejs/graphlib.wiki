@@ -6,6 +6,7 @@ This page describes the concepts in graphlib and provides a reference for the AP
     * [Node and Edge Representation](#node-and-edge-representation)
     * [Multigraphs](#multigraphs)
     * [Compound Graphs](#compound-graphs)
+    * [Default Labels](#default-labels)
     * [Graph API](#graph-api)
 * [Algorithms](#algorithms)
 
