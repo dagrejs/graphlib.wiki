@@ -5,7 +5,6 @@ Graphlib is a JavaScript library for creating and modifying directed and undirec
 * [Installing](#installing)
     * [NPM Install](#npm-install)
     * [Bower Install](#bower-install)
-    * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
 * [[Example]]
 * [[API Reference]]
