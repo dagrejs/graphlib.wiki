@@ -322,6 +322,8 @@ It takes `O((|E| + |V|) * log |V|)` time.
 
 [Dijkstra's algorithm]: http://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 
+**Example**:
+
 ![](https://github.com/cpettitt/graphlib/wiki/images/dijkstra-source.png)
 
 ```js
@@ -337,6 +339,52 @@ graphlib.alg.dijkstra(g, "A", weight);
 ```
 
 <a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
+
+This function finds the shortest path from each node to every other
+reachable node in the graph. It is similar to
+[`alg.dijkstra`](#alg-dijkstra), but instead of returning a single-source
+array, it returns a mapping of of `source -> alg.dijksta(g, source,
+weightFn, edgeFn)`.
+
+This function takes an optional `weightFn(e)` which returns the
+weight of the edge `e`. If no weightFn is supplied then each edge is
+assumed to have a weight of 1. This function throws an Error if any of
+the traversed edges have a negative edge weight.
+
+This function takes an optional `edgeFn(u)` which returns the ids of
+all edges incident to the node `u` for the purposes of shortest path
+traversal. By default this function uses the `g.outEdges`. 
+
+This function takes `O(|V| * (|E| + |V|) * log |V|)` time.
+
+**Example**:
+
+![](https://github.com/cpettitt/graphlib/wiki/images/dijkstra-source.png)
+
+```js
+function weight(e) { return g.edge(e); }
+
+graphlib.alg.dijkstraAll(g, function(e) { return g.edge(e); });
+
+// => { A:
+//       { A: { distance: 0 },
+//         B: { distance: 6, predecessor: 'C' },
+//         C: { distance: 4, predecessor: 'A' },
+//         D: { distance: 2, predecessor: 'A' },
+//         E: { distance: 8, predecessor: 'F' },
+//         F: { distance: 4, predecessor: 'D' } },
+//      B:
+//       { A: { distance: Infinity },
+//         B: { distance: 0 },
+//         C: { distance: Infinity },
+//         D: { distance: Infinity },
+//         E: { distance: 6, predecessor: 'B' },
+//         F: { distance: Infinity } },
+//      C: { ... },
+//      D: { ... },
+//      E: { ... },
+//      F: { ... } }
+```
 
 <a name="alg-find-cycles" href="#alg-find-cycles">#</a> alg.**findCycles**(*graph*)
 
