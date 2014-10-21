@@ -299,7 +299,9 @@ g2.edges()
 
 <a name="alg-components" href="#alg-components">#</a> alg.**components**(*graph*)
 
-<a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
+<a name="alg-dijkstra" href="#alg-dijkstra">#</a> alg.**dijkstra**(*graph*, *weightFn*, *edgeFn*)
+
+![](https://github.com/cpettitt/graphlib/wiki/images/dijkstra-source.png)
 
 <a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
 
