@@ -330,6 +330,8 @@ Takes `O(|V| + |E|)` time.
 
 **Example**:
 
+![](../images/topsort.png)
+
 ```js
 graphlib.alg.topsort(g)
 // [ '1', '2', '3', '4' ] or [ '1', '3', '2', '4' ]
