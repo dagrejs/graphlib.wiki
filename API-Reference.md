@@ -9,6 +9,8 @@ This page describes the concepts in graphlib and provides a reference for the AP
     * [Default Labels](#default-labels)
 * [Graph API](#graph-api)
 * [Serialization](#serialization)
+    * [json.read](#json-read)
+    * [json.write](#json-write)
 * [Algorithms](#algorithms)
     * [alg.components](#alg-components)
     * [alg.dijkstra](#alg-dijkstra)
