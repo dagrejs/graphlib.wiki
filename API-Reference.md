@@ -309,6 +309,27 @@ g2.edges()
 
 <a name="alg-is-acyclic" href="#alg-is-acyclic">#</a> alg.**isAcyclic**(*graph*)
 
+Given a Graph, `g`, this function returns `true` if the    
+graph has no cycles and returns `false` if it does. This algorithm returns 
+as soon as it detects the first cycle. You can use                         
+[`alg.findCycles`](#alg-findCycles) to get the actual list of cycles in the
+graph.                                                                     
+                                                                           
+```js                                                                      
+var g = new graphlib.Graph();                                               
+g.setNode(1);                                                        
+g.setNode(2);                                                        
+g.setNode(3);                                                        
+g.setEdge(1, 2);                                               
+g.setEdge(2, 3);                                               
+                                                                           
+graphlib.alg.isAcyclic(g);                                                    
+// => true                                                                 
+                                                                           
+g.setEdge(3, 1);                                               
+graphlib.alg.isAcyclic(g);                                                    
+// => false                                                                
+```                                                                        
 <a name="alg-postorder" href="#alg-postorder">#</a> alg.**postorder**(*graph*, *vs*)
 
 <a name="alg-preorder" href="#alg-preorder">#</a> alg.**preorder**(*graph*, *vs*)
