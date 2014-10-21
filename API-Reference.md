@@ -330,7 +330,7 @@ Takes `O(|V| + |E|)` time.
 
 **Example**:
 
-![](../images/topsort.png)
+![](https://github.com/cpettitt/graphlib/wiki/images/topsort.png)
 
 ```js
 graphlib.alg.topsort(g)
