@@ -256,7 +256,44 @@ Removes the edge (`v`, `w`) if the graph has an edge between `v` and `w` with th
 
 <a name="json-write" href="#json-write">#</a> json.**write**(*g*)
 
+Creates a JSONrepresentation of the graph that can be serialized to a string with [JSON.stringify](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify). The graph can later be restored using [json-read](#json-read).
+
+```js
+var g = new graphlib.Graph();
+g.setNode("a", { label: "node a" });
+g.setNode("b", { label: "node b" });
+g.setEdge("a", "b", { label: "edge a->b" });
+graphlib.json.write(g);
+// Returns the object:
+//
+// {
+//   "options": {
+//     "directed": true,
+//     "multigraph": false,
+//     "compound": false
+//   },
+//   "nodes": [
+//     { "v": "a", "value": { "label": "node a" } },
+//     { "v": "b", "value": { "label": "node b" } }
+//   ],
+//   "edges": [
+//     { "v": "a", "w": "b", "value": { "label": "edge a->b" } }
+//   ]
+// }
+```
+
 <a name="json-read" href="#json-read">#</a> json.**read**(*json*)
+
+Takes JSON as input and returns the graph representation. For example, if we have serialized the graph in [json-write](#json-write) to a string named `str`, we can restore it to a graph as follows:
+
+```js
+var g2 = graphlib.json.read(JSON.parse(str));
+
+g2.nodes();
+// ['a', 'b']
+g2.edges()
+// [ { v: 'a', w: 'b' } ]
+```
 
 ## Algorithms
 
