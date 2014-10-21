@@ -305,6 +305,35 @@ g2.edges()
 
 <a name="alg-find-cycles" href="#alg-find-cycles">#</a> alg.**findCycles**(*graph*)
 
+Given a Graph, `g`, this function returns all nodes that                
+are part of a cycle. As there may be more than one cycle in a graph this
+function return an array of these cycles, where each cycle is itself    
+represented by an array of ids for each node involved in that cycle.    
+[`alg.isAcyclic`](#alg-is-acyclic) is more efficient if you only need to
+determine whether a graph has a cycle or not.                           
+                                                                        
+```js                                                                   
+var g = new graphlib.Graph();                                           
+g.setNode(1);                                                           
+g.setNode(2);                                                           
+g.setNode(3);                                                           
+g.setEdge(1, 2);                                                        
+g.setEdge(2, 3);                                                        
+                                                                        
+graphlib.alg.findCycles(g);                                             
+// => []                                                                
+                                                                        
+g.setEdge(3, 1);                                                        
+graphlib.alg.findCycles(g);                                             
+// => [ [ '3', '2', '1' ] ]                                             
+                                                                        
+g.setNode(4);                                                           
+g.setNode(5);                                                           
+g.setEdge(4, 5);                                                        
+g.setEdge(5, 4);                                                        
+graphlib.alg.findCycles(g);                                             
+// => [ [ '3', '2', '1' ], [ '5', '4' ] ]                               
+
 <a name="alg-floyd-warshall" href="#alg-floyd-warshall">#</a> alg.**floydWarshall**(*graph*, *weightFn*, *edgeFn*)
 
 <a name="alg-is-acyclic" href="#alg-is-acyclic">#</a> alg.**isAcyclic**(*graph*)
