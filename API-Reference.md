@@ -320,6 +320,8 @@ default this function uses the `g.outEdges`.
 
 It takes `O((|E| + |V|) * log |V|)` time.
 
+[Dijkstra's algorithm]: http://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
+
 ![](https://github.com/cpettitt/graphlib/wiki/images/dijkstra-source.png)
 
 ```js
