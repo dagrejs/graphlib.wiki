@@ -332,7 +332,8 @@ g.setNode(5);
 g.setEdge(4, 5);                                                        
 g.setEdge(5, 4);                                                        
 graphlib.alg.findCycles(g);                                             
-// => [ [ '3', '2', '1' ], [ '5', '4' ] ]                               
+// => [ [ '3', '2', '1' ], [ '5', '4' ] ]
+```
 
 <a name="alg-floyd-warshall" href="#alg-floyd-warshall">#</a> alg.**floydWarshall**(*graph*, *weightFn*, *edgeFn*)
 
