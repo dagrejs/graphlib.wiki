@@ -10,6 +10,17 @@ This page describes the concepts in graphlib and provides a reference for the AP
 * [Graph API](#graph-api)
 * [Serialization](#serialization)
 * [Algorithms](#algorithms)
+    * [alg.components](#alg-components)
+    * [alg.dijkstra](#alg-dijkstra)
+    * [alg.dijkstraAll](#alg-dijkstra-all)
+    * [alg.findCycles](#alg-find-cycles)
+    * [alg.floydWarshall](#alg-floyd-warshall)
+    * [alg.isAcyclic](#alg-is-acyclic)
+    * [alg.postorder](#alg-postorder)
+    * [alg.preorder](#alg-preorder)
+    * [alg.prim](#alg-prim)
+    * [alg.tarjan](#alg-tarjan)
+    * [alg.topsort](#alg-topsort)
 
 ## Graph Concepts
 
@@ -443,9 +454,10 @@ g.setEdge(3, 1);
 graphlib.alg.isAcyclic(g);                                                    
 // => false                                                                
 ```                                                                        
-<a name="alg-postorder" href="#alg-postorder">#</a> alg.**postorder**(*graph*, *vs*)
 
 <a name="alg-preorder" href="#alg-preorder">#</a> alg.**preorder**(*graph*, *vs*)
+
+<a name="alg-postorder" href="#alg-postorder">#</a> alg.**postorder**(*graph*, *vs*)
 
 <a name="alg-prim" href="#alg-prim">#</a> alg.**prim**(*graph*, *weightFn*)
 
