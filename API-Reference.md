@@ -301,7 +301,38 @@ g2.edges()
 
 <a name="alg-dijkstra" href="#alg-dijkstra">#</a> alg.**dijkstra**(*graph*, *weightFn*, *edgeFn*)
 
+This function is an implementation of [Dijkstra's algorithm][] which finds
+the shortest path from `source` to all other nodes in `g`. This
+function returns a map of `v -> { distance, predecessor }`. The distance
+property holds the sum of the weights from `source` to `v` along the
+shortest path or `Number.POSITIVE_INFINITY` if there is no path from
+`source`. The predecessor property can be used to walk the individual
+elements of the path from `source` to `v` in reverse order.
+
+It takes an optional `weightFn(e)` which returns the weight of the edge
+`e`. If no weightFn is supplied then each edge is assumed to have a
+weight of 1. This function throws an `Error` if any of the traversed edges
+have a negative edge weight.
+
+It takes an optional `edgeFn(v)` which returns the ids of all edges
+incident to the node `v` for the purposes of shortest path traversal. By
+default this function uses the `g.outEdges`.
+
+It takes `O((|E| + |V|) * log |V|)` time.
+
 ![](https://github.com/cpettitt/graphlib/wiki/images/dijkstra-source.png)
+
+```js
+function weight(e) { return g.edge(e); }
+
+graphlib.alg.dijkstra(g, "A", weight);
+// => { A: { distance: 0 },
+//      B: { distance: 6, predecessor: 'C' },
+//      C: { distance: 4, predecessor: 'A' },
+//      D: { distance: 2, predecessor: 'A' },
+//      E: { distance: 8, predecessor: 'F' },
+//      F: { distance: 4, predecessor: 'D' } }
+```
 
 <a name="alg-dijkstra-all" href="#alg-dijkstra-all">#</a> alg.**dijkstraAll**(*graph*, *weightFn*, *edgeFn*)
 
