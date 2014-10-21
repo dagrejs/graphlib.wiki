@@ -318,3 +318,19 @@ g2.edges()
 <a name="alg-tarjan" href="#alg-tarjan">#</a> alg.**tarjan**(*graph*)
 
 <a name="alg-topsort" href="#alg-topsort">#</a> alg.**topsort**(*graph*)
+
+An implementation of [topological sorting](https://en.wikipedia.org/wiki/Topological_sorting).
+
+Given a Graph `g` this function returns an array of nodes
+such that for each edge `u -> v`, `u` appears before `v` in the array. If
+the graph has a cycle it is impossible to generate such a list and
+`CycleException` is thrown.
+
+Takes `O(|V| + |E|)` time.
+
+**Example**:
+
+```js
+graphlib.alg.topsort(g)
+// [ '1', '2', '3', '4' ] or [ '1', '3', '2', '4' ]
+```
