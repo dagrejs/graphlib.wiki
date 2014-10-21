@@ -312,7 +312,7 @@ g2.edges()
 Given a Graph, `g`, this function returns `true` if the    
 graph has no cycles and returns `false` if it does. This algorithm returns 
 as soon as it detects the first cycle. You can use                         
-[`alg.findCycles`](#alg-findCycles) to get the actual list of cycles in the
+[`alg.findCycles`](#alg-find-cycles) to get the actual list of cycles in the
 graph.                                                                     
                                                                            
 ```js                                                                      
