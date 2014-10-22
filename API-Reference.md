@@ -573,6 +573,57 @@ graphlib.alg.preorder(g, "A");
 
 <a name="alg-prim" href="#alg-prim">#</a> alg.**prim**(*graph*, *weightFn*)
 
+[Prim's algorithm][] takes a connected undirected graph and generates a
+[minimum spanning tree][]. This function returns the minimum spanning
+tree as an undirected graph. This algorithm is derived from the description
+in "Introduction to Algorithms", Third Edition, Cormen, et al., Pg 634.
+
+This function takes a `weightFn(e)` which returns the weight of the edge
+`e`. It throws an Error if the graph is not connected.
+
+This function takes `O(|E| log |V|)` time.
+
+[Prim's algorithm]: https://en.wikipedia.org/wiki/Prim's_algorithm
+[minimum spanning tree]: https://en.wikipedia.org/wiki/Minimum_spanning_tree
+
+**Example**:
+
+![](https://github.com/cpettitt/graphlib/wiki/images/prim-input.png)
+<!-- SOURCE:
+digraph {
+node [shape=circle, style="fill:white;stroke:#333;stroke-width:1.5px"]
+edge [labeloffset=2 labelpos=r arrowhead="none"]
+rankdir=lr
+A -> B [label=3]
+A -> D [label=12]
+B -> C [label=6]
+B -> D [label=1]
+C -> D [label=1]
+D -> E [label=2]
+C -> E [label=9]
+}
+-->
+
+```js
+function weight(e) { return g(e); }
+graphlib.alg.prim(g, weight);
+```
+
+Returns a tree (represented as a Graph) of the following form:
+
+![](https://github.com/cpettitt/graphlib/wiki/images/prim-output.png)
+<!-- SOURCE:
+digraph {
+node [shape=circle, style="fill:white;stroke:#333;stroke-width:1.5px"]
+edge [labeloffset=2 labelpos=r arrowhead="none"]
+rankdir=lr
+A -> B
+B -> C
+B -> D
+D -> E
+}
+-->
+
 <a name="alg-tarjan" href="#alg-tarjan">#</a> alg.**tarjan**(*graph*)
 
 This function is an implementation of [Tarjan's algorithm][] which finds
