@@ -318,7 +318,7 @@ in the component.
 
 [connected components]: http://en.wikipedia.org/wiki/Connected_component_(graph_theory)
 
-**Example**"
+**Example**
 
 ![](https://github.com/cpettitt/graphlib/wiki/images/components.png)
 ```js
