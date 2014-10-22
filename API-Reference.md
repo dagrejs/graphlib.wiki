@@ -461,6 +461,25 @@ graphlib.alg.isAcyclic(g);
 // => false                                                                
 ```                                                                        
 
+<a name="alg-postorder" href="#alg-postorder">#</a> alg.**postorder**(*graph*, *vs*)
+
+This function performs a [postorder traversal][] of the graph `g` starting
+at the nodes `vs`. For each node visited, `v`,  the function `callback(v)`
+is called.
+
+[postorder traversal]: https://en.wikipedia.org/wiki/Tree_traversal#Depth-first
+![](https://github.com/cpettitt/graphlib/wiki/images/preorder.png)
+
+```js
+graphlib.alg.postorder(g, "A");
+// => One of:
+// [ "B", "D", "E", C", "A" ]
+// [ "B", "E", "D", C", "A" ]
+// [ "D", "E", "C", B", "A" ]
+// [ "E", "D", "C", B", "A" ]
+```
+
+
 <a name="alg-preorder" href="#alg-preorder">#</a> alg.**preorder**(*graph*, *vs*)
 
 This function performs a [preorder traversal][] of the graph `g` starting
@@ -482,8 +501,6 @@ graphlib.alg.preorder(g, "A");
 // [ "A", "C", "D", "E", "B" ]
 // [ "A", "C", "E", "D", "B" ]
 ```
-
-<a name="alg-postorder" href="#alg-postorder">#</a> alg.**postorder**(*graph*, *vs*)
 
 <a name="alg-prim" href="#alg-prim">#</a> alg.**prim**(*graph*, *weightFn*)
 
