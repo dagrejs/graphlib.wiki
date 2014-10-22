@@ -455,7 +455,7 @@ graphlib.alg.findCycles(g);
 
 This function is an implementation of the [Floyd-Warshall algorithm][],
 which finds the shortest path from each node to every other reachable node
-in the graph. It is similar to [`alg.dijkstraAll`](#alg-dijkstraAll), but
+in the graph. It is similar to [`alg.dijkstraAll`](#alg-dijkstra-all), but
 it handles negative edge weights and is more efficient for some types of
 graphs. This function returns a map of `source -> { target -> { distance,
 predecessor }`. The distance property holds the sum of the weights from
@@ -473,7 +473,7 @@ all edges incident to the node `v` for the purposes of shortest path
 traversal. By default this function uses the `outEdges` function on the
 supplied graph.
 
-This algorithm takes O(|V|^3) time.
+This algorithm takes `O(|V|^3)` time.
 
 [Floyd-Warshall algorithm]: https://en.wikipedia.org/wiki/Floyd-Warshall_algorithm
 
