@@ -575,6 +575,45 @@ graphlib.alg.preorder(g, "A");
 
 <a name="alg-tarjan" href="#alg-tarjan">#</a> alg.**tarjan**(*graph*)
 
+This function is an implementation of [Tarjan's algorithm][] which finds
+all [strongly connected components][] in the directed graph `g`. Each
+strongly connected component is composed of nodes that can reach all other
+nodes in the component via directed edges. A strongly connected component
+can consist of a single node if that node cannot both reach and be reached
+by any other specific node in the graph. Components of more than one node
+are guaranteed to have at least one cycle.
+
+This function returns an array of components. Each component is itself an
+array that contains the ids of all nodes in the component.
+
+[Tarjan's algorithm]: http://en.wikipedia.org/wiki/Tarjan's_strongly_connected_components_algorithm
+[strongly connected components]: http://en.wikipedia.org/wiki/Strongly_connected_component
+
+**Example**:
+
+![](https://github.com/cpettitt/graphlib/wiki/images/tarjan.png)
+<!-- SOURCE:
+digraph {
+node [shape=circle, style="fill:white;stroke:#333;stroke-width:1.5px"]
+edge [lineInterpolate=bundle]
+rankdir=lr
+
+A -> B -> C -> D -> H -> G -> F
+F -> G
+D -> C
+H -> D
+B -> E -> G
+E -> A
+}
+-->
+
+```js
+graphlib.alg.tarjan(g);
+// => [ [ 'F', 'G' ],
+//      [ 'H', 'D', 'C' ],
+//      [ 'E', 'B', 'A' ] ]
+```
+
 <a name="alg-topsort" href="#alg-topsort">#</a> alg.**topsort**(*graph*)
 
 An implementation of [topological sorting](https://en.wikipedia.org/wiki/Topological_sorting).
