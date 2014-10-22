@@ -312,6 +312,22 @@ g2.edges()
 
 <a name="alg-components" href="#alg-components">#</a> alg.**components**(*graph*)
 
+Finds all [connected components][] in a graph and returns an array of these
+components. Each component is itself an array that contains the ids of nodes
+in the component.
+
+[connected components]: http://en.wikipedia.org/wiki/Connected_component_(graph_theory)
+
+**Example**"
+
+![](https://github.com/cpettitt/graphlib/wiki/images/components.png)
+```js
+graphlib.alg.components(g);
+// => [ [ 'A', 'B', 'C', 'D' ],
+//      [ 'E', 'F', 'G' ],
+//      [ 'H', 'I' ] ]
+```
+
 <a name="alg-dijkstra" href="#alg-dijkstra">#</a> alg.**dijkstra**(*graph*, *weightFn*, *edgeFn*)
 
 This function is an implementation of [Dijkstra's algorithm][] which finds
