@@ -618,8 +618,8 @@ node [shape=circle, style="fill:white;stroke:#333;stroke-width:1.5px"]
 edge [labeloffset=2 labelpos=r arrowhead="none"]
 rankdir=lr
 A -> B
-B -> C
 B -> D
+C -> D
 D -> E
 }
 -->
