@@ -1,10 +1,10 @@
 This page provides a small example of how to use graphlib.
 
 ```js
-var Digraph = require("graphlib").Digraph;
+var Graph = require("graphlib").Graph;
 
-// Create a new empty graph
-var g = new Digraph();
+// Create a new directed graph
+var g = new Graph();
 
 // Add node "a" to the graph with no label
 g.setNode("a");
@@ -15,14 +15,15 @@ g.hasNode("a");
 // Add node "b" to the graph with a String label
 g.setNode("b", "b's value");
 
-// Prints `b's value`
-console.log(g.getNode("b"));
+// Get the label for node b
+g.node("b");
+// => "b's value"
 
 // Add node "c" to the graph with an Object label
 g.setNode("c", { k: 123 });
 
-// Prints `[ 'a', 'b', 'c' ]`
-console.log(g.nodeIds());
+console.log(g.nodes());
+// => `[ 'a', 'b', 'c' ]`
 
 // Add a directed edge from "a" to "b", but assign no label
 g.setEdge("a", "b");
@@ -32,14 +33,15 @@ g.setEdge("a", "b");
 // created with an undefined label.
 g.setEdge("c", "d", { k: 456 });
 
-// Prints `[ { v: 'a', w: 'b' },
-//           { v: 'c', w: 'd', label: { k: 456 } } ]`.
-console.log(g.edges());
+g.edges();
+// => `[ { v: 'a', w: 'b' },
+//       { v: 'c', w: 'd', label: { k: 456 } } ]`.
 
-// Which edges leave node "a"? This prints `[ { v: 'a', w: 'b' } ]`
-console.log(g.outEdges("a"));
+// Which edges leave node "a"?
+g.outEdges("a");
+// => `[ { v: 'a', w: 'b' } ]`
 
-// Which edges enter and leave node "d"? This prints
-// `[ { v: 'c', w: 'd', label: { k: 456 } } ]`
-console.log(g.nodeEdges("d"));
+// Which edges enter and leave node "d"?
+g.nodeEdges("d");
+// => `[ { v: 'c', w: 'd', label: { k: 456 } } ]`
 ```
