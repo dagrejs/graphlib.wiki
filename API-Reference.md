@@ -136,7 +136,7 @@ directed.edge("b", "a"); // returns undefined
 var undirected = new Graph({ directed: false });
 undirected.setEdge("a", "b", "my-label");
 undirected.edge("a", "b"); // returns "my-label"
-undirected.edge("b", "a"); // returns undefined
+undirected.edge("b", "a"); // returns "my-label"
 ```
 
 <a name="isMultigraph" href="#isMultigraph">#</a> graph.**isMultigraph**()
