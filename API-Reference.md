@@ -200,7 +200,7 @@ Returns `true` if the graph has a node with the id `v`. Takes `O(1)` time.
 
 <a name="node" href="#node">#</a> graph.**node**(*v*)
 
-Returns the label assigned to the node with the id `v` if it is in the graph. Otherwise returns `false`. Takes `O(1)` time.
+Returns the label assigned to the node with the id `v` if it is in the graph. Otherwise returns `undefined`. Takes `O(1)` time.
 
 <a name="setNode" href="#setNode">#</a> graph.**setNode**(*v*, *[label]*)
 
