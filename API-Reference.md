@@ -328,7 +328,7 @@ graphlib.alg.components(g);
 //      [ 'H', 'I' ] ]
 ```
 
-<a name="alg-dijkstra" href="#alg-dijkstra">#</a> alg.**dijkstra**(*graph*, *weightFn*, *edgeFn*)
+<a name="alg-dijkstra" href="#alg-dijkstra">#</a> alg.**dijkstra**(*graph*, *source*, *weightFn*, *edgeFn*)
 
 This function is an implementation of [Dijkstra's algorithm][] which finds
 the shortest path from `source` to all other nodes in `g`. This
