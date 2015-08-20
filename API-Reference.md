@@ -184,7 +184,7 @@ Returns the ids of the nodes in the graph. Use [node(v)](#node) to get the label
 
 <a name="edges" href="#edges">#</a> graph.**edges**()
 
-Returns the `[edgeObj](#node-and-edge-representation)` for each edge in the graph. Use [edge(edgeObj)](#edge) to get the label for each edge. Takes `O(|E|)` time.
+Returns the [`edgeObj`](#node-and-edge-representation) for each edge in the graph. Use [edge(edgeObj)](#edge) to get the label for each edge. Takes `O(|E|)` time.
 
 <a name="sources" href="#sources">#</a> graph.**sources**()
 
