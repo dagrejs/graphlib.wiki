@@ -15,7 +15,7 @@ Graphlib is a JavaScript library for creating and modifying directed and undirec
 
 ## Example
 
-This following code block shows a small example of how to use graphlib.
+This following code block shows a small example of how to use graphlib in node.js:
 
 ```js
 var Graph = require("graphlib").Graph;
@@ -63,6 +63,15 @@ g.outEdges("a");
 // Which edges enter and leave node "d"?
 g.nodeEdges("d");
 // => `[ { v: 'c', w: 'd' } ]`
+```
+
+or graphlib can be included in a webpage:
+
+```html
+<script src="http://PATH/TO/graphlib.min.js"></script>
+ <script>
+var g = new graphlib.Graph();
+// ...etc.
 ```
 
 ## Installing 
