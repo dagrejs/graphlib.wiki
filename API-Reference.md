@@ -316,6 +316,8 @@ Finds all [connected components][] in a graph and returns an array of these
 components. Each component is itself an array that contains the ids of nodes
 in the component.
 
+This function takes `O(|V|)` time.
+
 [connected components]: http://en.wikipedia.org/wiki/Connected_component_(graph_theory)
 
 **Example**
