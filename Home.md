@@ -9,7 +9,7 @@ Graphlib is a JavaScript library for creating and modifying directed and undirec
     * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
 * [[API Reference]]
-* [Bug Tracking](/cpettitt/graphlib/issues)
+* [Bug Tracking](/dagrejs/graphlib/issues)
 * [[Contributing]]
 * [License](#license)
 
@@ -94,15 +94,15 @@ You can install graphlib with bower using the following command:
 
 You can get the latest browser-ready scripts:
 
-* [graphlib.js](http://cpettitt.github.io/project/graphlib/latest/graphlib.js)
-* [graphlib.min.js](http://cpettitt.github.io/project/graphlib/latest/graphlib.min.js)
+* [graphlib.js](https://dagrejs.github.io/project/graphlib/latest/graphlib.js)
+* [graphlib.min.js](https://dagrejs.github.io/project/graphlib/latest/graphlib.min.js)
 
 You can also get the scripts for a particular version. For example, to get v0.8.1:
 
-* [graphlib.js](http://cpettitt.github.io/project/graphlib/v0.8.1/graphlib.js)
-* [graphlib.min.js](http://cpettitt.github.io/project/graphlib/v0.8.1/graphlib.min.js)
+* [graphlib.js](https://dagrejs.github.io/project/graphlib/v0.8.1/graphlib.js)
+* [graphlib.min.js](https://dagrejs.github.io/project/graphlib/v0.8.1/graphlib.min.js)
 
-Look at the [releases page](https://github.com/cpettitt/graphlib/releases) to find a list of versions.
+Look at the [releases page](https://github.com/dagrejs/graphlib/releases) to find a list of versions.
 
 ### Source Build
 
@@ -117,4 +117,4 @@ of the project.
 
 ## License
 
-Graphlib is licensed under the terms of the MIT License. See [LICENSE](/cpettitt/graphlib/blob/master/LICENSE) for details.
+Graphlib is licensed under the terms of the MIT License. See [LICENSE](/dagrejs/graphlib/blob/master/LICENSE) for details.
