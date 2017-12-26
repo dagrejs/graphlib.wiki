@@ -82,7 +82,7 @@ Before installing this library you need to install the [npm package manager](htt
 
 To get graphlib from npm, use:
 
-    $ npm install graphlib
+    $ npm install @dagrejs/graphlib
 
 ### Bower Install
 
