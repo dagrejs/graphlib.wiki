@@ -97,10 +97,10 @@ You can get the latest browser-ready scripts:
 * [graphlib.js](https://dagrejs.github.io/project/graphlib/latest/graphlib.js)
 * [graphlib.min.js](https://dagrejs.github.io/project/graphlib/latest/graphlib.min.js)
 
-You can also get the scripts for a particular version. For example, to get v0.8.1:
+You can also get the scripts for a particular version. For example, to get v2.1.2:
 
-* [graphlib.js](https://dagrejs.github.io/project/graphlib/v0.8.1/graphlib.js)
-* [graphlib.min.js](https://dagrejs.github.io/project/graphlib/v0.8.1/graphlib.min.js)
+* [graphlib.js](https://dagrejs.github.io/project/graphlib/v2.1.2/graphlib.js)
+* [graphlib.min.js](https://dagrejs.github.io/project/graphlib/v2.1.2/graphlib.min.js)
 
 Look at the [releases page](https://github.com/dagrejs/graphlib/releases) to find a list of versions.
 
