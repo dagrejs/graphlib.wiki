@@ -301,6 +301,8 @@ Takes JSON as input and returns the graph representation. For example, if we hav
 
 ```js
 var g2 = graphlib.json.read(JSON.parse(str));
+// or, in order to copy the graph
+var g3 = graphlib.json.read(graphlib.json.write(g))
 
 g2.nodes();
 // ['a', 'b']
