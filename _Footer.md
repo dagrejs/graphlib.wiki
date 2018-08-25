@@ -1,1 +1,1 @@
-<script>alert()</script>
+GraphLib - The Javascript Graph Library
