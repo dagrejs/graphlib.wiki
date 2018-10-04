@@ -18,7 +18,7 @@ Graphlib is a JavaScript library for creating and modifying directed and undirec
 This following code block shows a small example of how to use graphlib in node.js:
 
 ```js
-var Graph = require("graphlib").Graph;
+var Graph = require("@dagrejs/graphlib").Graph;
 
 // Create a new directed graph
 var g = new Graph();
