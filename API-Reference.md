@@ -38,7 +38,7 @@ By default this will create a directed graph that does not allow multi-edges or 
 * **multigraph**: set to `true` to allow a graph to have multiple edges between the same pair of nodes. Default: `false`.
 * **compound**: set to `true` to allow a graph to have compound nodes - nodes which can be the parent of other nodes. Default: `false`.
 
-To set the options, pass in an options array to the `Graph` constructor. For example, to create a directed compound multigraph:
+To set the options, pass in an options object to the `Graph` constructor. For example, to create a directed compound multigraph:
 
 ```js
 var g = new Graph({ directed: true, compound: true, multigraph: true });
