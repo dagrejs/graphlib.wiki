@@ -4,7 +4,7 @@ Graphlib is a JavaScript library for creating and modifying directed and undirec
 
 * [Example](#example)
 * [Installing](#installing)
-    * [NPM Install](#npm-install)
+    * [npm Install](#npm-install)
     * [Bower Install](#bower-install)
     * [Browser Scripts](#browser-scripts)
     * [Source Build](#source-build)
@@ -76,7 +76,7 @@ var g = new graphlib.Graph();
 
 ## Installing 
 
-### NPM Install
+### npm Install
 
 Before installing this library you need to install the [npm package manager](http://npmjs.org/).
 
