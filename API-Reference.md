@@ -90,8 +90,8 @@ With multiple edges between two nodes we need some way to uniquely identify each
 var g = new Graph({ multigraph: true });
 g.setEdge("a", "b", "edge1-label", "edge1");
 g.setEdge("a", "b", "edge2-label", "edge2");
-g.getEdge("a", "b", "edge1"); // returns "edge1-label"
-g.getEdge("a", "b", "edge2"); // returns "edge2-label"
+g.edge("a", "b", "edge1"); // returns "edge1-label"
+g.edge("a", "b", "edge2"); // returns "edge2-label"
 g.edges(); // returns [{ v: "a", w: "b", name: "edge1" },
            //          { v: "a", w: "b", name: "edge2" }]
 ```
