@@ -261,7 +261,7 @@ Returns the label for the edge (`v`, `w`) if the graph has an edge between `v` a
 
 Creates or updates the label for the edge (`v`, `w`) with the optionally supplied `name`. If `label` is supplied it is set as the value for the edge. If `label` is not supplied and the edge was created by this call then the [default edge label](#default-labels) will be assigned. The `name` parameter is only useful with [multigraphs](#multigraphs). Returns the graph, allowing this to be chained with other functions. Takes `O(1)` time.
 
-<a name="removeEdge" href="#removeEdge">#</a> graph.**removeEdge**(*v*, *w*)
+<a name="removeEdge" href="#removeEdge">#</a> graph.**removeEdge**(*v*, *w*, *[name]*)
 
 Removes the edge (`v`, `w`) if the graph has an edge between `v` and `w` with the optional `name`. If not this function does nothing. The `name` parameter is only useful with [multigraphs](#multigraphs). `v` and `w` can be interchanged for undirected graphs. Takes `O(1)` time.
 
