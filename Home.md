@@ -84,12 +84,6 @@ To get graphlib from npm, use:
 
     $ npm install @dagrejs/graphlib
 
-### Bower Install
-
-You can install graphlib with bower using the following command:
-
-    $ bower install graphlib
-
 ### Browser Scripts
 
 You can get the latest browser-ready scripts:
